@@ -1,0 +1,143 @@
+/* booking.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  background: #fff;
+  padding: 40px 45px;
+  border-radius: 20px;
+  box-shadow:
+    0 4px 15px rgba(74, 144, 226, 0.3),
+    0 8px 24px rgba(74, 144, 226, 0.2);
+  max-width: 420px;
+  width: 100%;
+  transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+  box-shadow:
+    0 6px 20px rgba(74, 144, 226, 0.5),
+    0 12px 40px rgba(74, 144, 226, 0.3);
+}
+
+.form h2 {
+  margin: 0 0 12px 0;
+  font-weight: 700;
+  font-size: 2.1rem;
+  color: #222;
+  text-align: center;
+  letter-spacing: 1px;
+  user-select: none;
+}
+
+.form p {
+  color: #666;
+  font-weight: 400;
+  margin-bottom: 30px;
+  font-size: 1rem;
+  text-align: center;
+  user-select: none;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #444;
+  font-size: 1rem;
+  user-select: none;
+}
+
+/* Inputs and Selects */
+input[type="text"],
+input[type="date"],
+input[type="time"],
+select {
+  width: 100%;
+  padding: 14px 18px;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-weight: 400;
+  color: #222;
+  background: #fafafa;
+  outline: none;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+  user-select: text;
+}
+
+/* Focus styles */
+input[type="text"]:focus,
+input[type="date"]:focus,
+input[type="time"]:focus,
+select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.6);
+  background: #fff;
+}
+
+/* Placeholder styling */
+input::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+/* Button */
+button {
+  margin-top: 30px;
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(90deg, #4a90e2 0%, #357ABD 100%);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(74, 144, 226, 0.4);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+button:hover,
+button:focus {
+  background: linear-gradient(90deg, #357ABD 0%, #2a5cae 100%);
+  box-shadow: 0 8px 20px rgba(53, 122, 189, 0.7);
+  outline: none;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 25px;
+    max-width: 100%;
+  }
+
+  .form h2 {
+    font-size: 1.8rem;
+  }
+
+  button {
+    font-size: 1rem;
+    padding: 14px;
+  }
+}
